@@ -58,12 +58,14 @@ a:focus-visible { outline: 3px solid #8da94b; outline-offset: 4px; }
 .visual-exo .visual-art span { color: #668d70; }
 .visual-atc { color: #293a35; background: #d9e4d7; }
 .visual-atc .visual-art span { color: #668d70; }
+.visual-robotics { color: #293a35; background: #d9e4d7; }
+.visual-robotics .visual-art span { color: #668d70; }
 .visual-autonomy { color: #f4f4ed; background: #333f48; }
 .visual-autonomy .visual-art span { color: #c7e17d; }
 .visual-vla { color: #f4f4ed; background: #333f48; }
 .visual-vla .visual-art span { color: #c7e17d; }
-.visual-gokart { color: #293a35; background: #d9e4d7; }
-.visual-gokart .visual-art span { color: #668d70; }
+.visual-gokart { color: #f4f4ed; background: #333f48; }
+.visual-gokart .visual-art span { color: #c7e17d; }
 .visual-decorative { color: #edf5e9; background: #355c50; }
 .visual-decorative .visual-art span { color: #668d70; }
 .project-body { padding: 24px 24px 26px; }
@@ -259,4 +261,42 @@ code { background: #edf0eb; padding: 2px 4px; }
 
 .project-detail h2:first-of-type {
   margin-top: 0 !important; /* Removes top margin from the "Overview" heading */
+}
+
+/* Two-column hero: text left, square headshot right */
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero-portrait {
+  width: 220px;
+  height: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.hero-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* Stack on mobile */
+@media (max-width: 768px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero-portrait {
+    width: 160px;
+    height: 160px;
+  }
 }

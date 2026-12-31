@@ -77,11 +77,7 @@
 <body>
   <div id="wrapper">
     <header id="header">
-      <div class="header-profile-box">
-        <!-- Replace inner <img> when you have your headshot photo -->
-        <div class="profile-avatar-placeholder">AG</div>
-        <h1><a href="index.html">ANJIKA GANJOO</a></h1>
-      </div>
+      <h1><a href="index.html">ANJIKA GANJOO</a></h1>
       <nav class="links" aria-label="Main navigation">
         <ul>
           <li><a href="#projects">Projects</a></li>
@@ -108,13 +104,20 @@
 
     <div id="main">
       <section class="hero">
-        <p class="eyebrow">MECHANICAL ENGINEERING · ROBOTICS · AUTONOMOUS SYSTEMS</p>
-        <h2>Anjika Ganjoo</h2>
-        <h3>Portfolio</h3>
-        <p class="hero-copy">I'm Anjika, a third year at Georgia Tech passionate about robotics, autonomous systems, and products that solve meaningful real-world problems.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="button" href="#contact">Get in touch</a>
+        <div class="hero-layout">
+          <div class="hero-text">
+            <p class="eyebrow">MECHANICAL ENGINEERING · ROBOTICS · DESIGN</p>
+            <h2>Anjika Ganjoo</h2>
+            <h3>Portfolio</h3>
+            <p class="hero-copy">I'm Anjika, a third year at Georgia Tech passionate about robotics, mechanical design, and products that solve real-world problems.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+              <a class="button" href="#contact">Get in touch</a>
+            </div>
+          </div>
+          <div class="hero-portrait">
+            <img src="assets/images/headshot.jpg" alt="Portrait of Anjika Ganjoo">
+          </div>
         </div>
       </section>
 
@@ -125,10 +128,23 @@
         </div>
         <div class="project-grid">
           
-          <!-- 01 / Drone Autonomous System Hardware + Software Integration -->
+          <!-- 01 / Personal Robotic Arm -->
+          <article class="project-card">
+            <a class="project-visual visual-robotics" href="projects/robot-arm.html" aria-label="View personal robotic arm project">
+              <span class="visual-label">01 / PERSONAL ROBOTICS</span><span class="visual-art">ARM</span>
+            </a>
+            <div class="project-body">
+              <p class="project-type">MANIPULATION · MECHATRONICS</p>
+              <h3><a href="projects/robot-arm.html">Personal Robotic Arm</a></h3>
+              <ul class="tags"><li>SolidWorks</li><li>3D Printing</li><li>Actuation</li></ul>
+              <a class="text-link" href="projects/robot-arm.html">View project <span>↗</span></a>
+            </div>
+          </article>
+
+          <!-- 02 / Drone Autonomous System Hardware + Software Integration -->
           <article class="project-card">
             <a class="project-visual visual-autonomy" href="projects/autonomy.html" aria-label="View drone autonomous system hardware and software integration project">
-              <span class="visual-label">01 / AUTONOMOUS SYSTEMS</span><span class="visual-art">DRONE</span>
+              <span class="visual-label">02 / AUTONOMOUS SYSTEMS</span><span class="visual-art">DRONE</span>
             </a>
             <div class="project-body">
               <p class="project-type">ROBOTICS · HARDWARE · SOFTWARE INTEGRATION</p>
@@ -138,10 +154,10 @@
             </div>
           </article>
 
-          <!-- 02 / ME 2110 Competition Robot -->
+          <!-- 03 / ME 2110 Competition Robot -->
           <article class="project-card">
             <a class="project-visual visual-me2110" href="projects/me2110-robot.html" aria-label="View ME 2110 competition robot project">
-              <span class="visual-label">02 / ROBOTICS & CONTROL</span><span class="visual-art">ROBOT</span>
+              <span class="visual-label">03 / ROBOTICS & CONTROL</span><span class="visual-art">ROBOT</span>
             </a>
             <div class="project-body">
               <p class="project-type">MECHATRONICS · COMPETITION ROBOTICS</p>
@@ -151,10 +167,10 @@
             </div>
           </article>
 
-          <!-- 03 / Exoskeleton Component Design -->
+          <!-- 04 / Exoskeleton Component Design -->
           <article class="project-card">
             <a class="project-visual visual-exo" href="projects/exoskeleton.html" aria-label="View exoskeleton component design project">
-              <span class="visual-label">03 / BIOMECHANICS</span><span class="visual-art">EXO</span>
+              <span class="visual-label">04 / BIOMECHANICS</span><span class="visual-art">EXO</span>
             </a>
             <div class="project-body">
               <p class="project-type">ASSISTIVE TECHNOLOGY · MECHANICAL DESIGN</p>
@@ -164,10 +180,10 @@
             </div>
           </article>
 
-          <!-- 04 / Vision Language Action Model Pipeline -->
+          <!-- 05 / Vision Language Action Model Pipeline -->
           <article class="project-card">
             <a class="project-visual visual-vla" href="projects/robot-learning.html" aria-label="View Vision Language Action Model pipeline project">
-              <span class="visual-label">04 / ROBOT LEARNING</span><span class="visual-art">VLA</span>
+              <span class="visual-label">05 / ROBOT LEARNING</span><span class="visual-art">VLA</span>
             </a>
             <div class="project-body">
               <p class="project-type">ROBOT LEARNING · AI PIPELINES</p>
@@ -177,10 +193,10 @@
             </div>
           </article>
 
-          <!-- 05 / Prosthetic Feedback Component Design -->
+          <!-- 06 / Prosthetic Feedback Component Design -->
           <article class="project-card">
             <a class="project-visual visual-prosthetic" href="projects/prosthetic.html" aria-label="View prosthetic feedback component design project">
-              <span class="visual-label">05 / HUMAN-CENTERED DESIGN</span><span class="visual-art">HAND</span>
+              <span class="visual-label">06 / HUMAN-CENTERED DESIGN</span><span class="visual-art">HAND</span>
             </a>
             <div class="project-body">
               <p class="project-type">MEDICAL ROBOTICS · FEEDBACK SYSTEMS</p>
@@ -190,10 +206,10 @@
             </div>
           </article>
 
-          <!-- 06 / Air Traffic Control Decision Support & LLM Research -->
+          <!-- 07 / Air Traffic Control Decision Support & LLM Research -->
           <article class="project-card">
             <a class="project-visual visual-atc" href="projects/mitre-atc.html" aria-label="View Air Traffic Control decision support and LLM research project">
-              <span class="visual-label">06 / HUMAN-AI INTERACTION</span><span class="visual-art">ATC</span>
+              <span class="visual-label">07 / HUMAN-AI INTERACTION</span><span class="visual-art">ATC</span>
             </a>
             <div class="project-body">
               <p class="project-type">DECISION SUPPORT · LLM RESEARCH</p>
@@ -203,10 +219,10 @@
             </div>
           </article>
 
-          <!-- 07 / Educational Go Kart -->
+          <!-- 08 / Educational Go Kart -->
           <article class="project-card">
             <a class="project-visual visual-gokart" href="projects/go-kart.html" aria-label="View ME 1670 Go Kart project">
-              <span class="visual-label">07 / MECHANICAL DESIGN</span><span class="visual-art">KART</span>
+              <span class="visual-label">08 / MECHANICAL DESIGN</span><span class="visual-art">KART</span>
             </a>
             <div class="project-body">
               <p class="project-type">SUBSYSTEM ASSEMBLY · VEHICLE DESIGN</p>
@@ -216,10 +232,10 @@
             </div>
           </article>
 
-          <!-- 08 / Cultural Decorative Item -->
+          <!-- 09 / Cultural Decorative Item -->
           <article class="project-card">
             <a class="project-visual visual-decorative" href="projects/decorative-item.html" aria-label="View ME 1670 decorative design item project">
-              <span class="visual-label">08 / PRODUCT DESIGN</span><span class="visual-art">DECOR</span>
+              <span class="visual-label">09 / PRODUCT DESIGN</span><span class="visual-art">DECOR</span>
             </a>
             <div class="project-body">
               <p class="project-type">PROTOTYPING · RAPID FABRICATION</p>
@@ -228,6 +244,7 @@
               <a class="text-link" href="projects/decorative-item.html">View project <span>↗</span></a>
             </div>
           </article>
+
 
         </div>
       </section>
@@ -301,7 +318,7 @@
           </div>
           <div class="skill-card">
             <h3>CAD & Hardware</h3>
-            <p>SolidWorks · Fusion 360 · Prototyping · DFM· Laser Cutting · Carbon Fiber Manufacturing</p>
+            <p>SolidWorks · Fusion 360 · Onshape · Prototyping · DFM· Laser Cutting · Carbon Fiber Manufacturing</p>
           </div>
           <div class="skill-card">
             <h3>AI & Robotics</h3>
